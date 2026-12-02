@@ -10,14 +10,18 @@ title: <strong>Research</strong>
    [IZA Discussion Paper 18149](https://docs.iza.org/dp18149.pdf) | [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5260167) | [Journal Link](https://www.journals.uchicago.edu/doi/10.1086/744122)
 
 ## <strong>Working Papers</strong>
-1. [Mental Healthcare Facilities and Mortality: Evidence from Local Access and Insurance Expansion](Ola-Yusuff-Mental-Healthcare-Facilities-Mortality.pdf) | [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7087058)<br>
-*Status: Under review*
+<!--1. [Mental Healthcare Facilities and Mortality: Evidence from Local Access and Insurance Expansion](Ola-Yusuff-Mental-Healthcare-Facilities-Mortality.pdf) | [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7087058)<br>
+*Status: Under review* -->
+1. [Health Effects of Local Access to Mental Health Treatment Facilities: Evidence from Two Eras of the Overdose Crisis](Ola-Yusuff-Local-Access-Mental-Health-Treatment-Facilities.pdf) | [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7087058)<br>
+*Status: Submitted*
 
 <details>
 <summary>Abstract (click to expand)</summary>
 <div style="margin-top: 10px; text-align: justify;">
 
-Do mental health treatment facilities save lives? Using county-level variation in facility openings from County Business Patterns data matched to the universe of U.S. mortality records (1999-2016), I estimate heterogeneity-robust event studies of a county's first facility: all-cause deaths fall by roughly 3 percent, about 1 percent of deaths in population-weighted per-person terms, with no differential pre-trends. In the full county panel, each additional facility prevents 1.56 deaths per 100,000 residents annually. A cause-of-death decomposition attributes the effect to mental health related deaths and to chronic-disease deaths, with placebo causes unchanged, direct evidence that treatment spills over onto physical health. Medicaid expansion amplifies facility effects, indicating that insurance coverage and treatment infrastructure are complements: facilities in high-uninsurance expansion counties prevent 1.80 all-cause and 0.16 MBD deaths per 100,000. Facilities operate partly by connecting patients to disability benefits and prescription treatment. Conservative estimates imply $11.7 million in annual net benefits per facility.
+I use county counts of mental health and substance use treatment establishments and restricted mortality records for 1999 to 2016 to examine how local treatment provision relates to mortality. Through 2008, a 10 percent increase in establishments at the weighted mean was followed by a 0.7 percent lower suicide rate and 1.5 percent lower overdose death rate among residents under 65. Both estimates change little after accounting for establishments in neighboring counties within 100 miles. After 2008, both associations weaken significantly, and state changes in establishment counts and in federal survey counts of substance use treatment facilities become less correlated.
+
+<!--1Do mental health treatment facilities save lives? Using county-level variation in facility openings from County Business Patterns data matched to the universe of U.S. mortality records (1999-2016), I estimate heterogeneity-robust event studies of a county's first facility: all-cause deaths fall by roughly 3 percent, about 1 percent of deaths in population-weighted per-person terms, with no differential pre-trends. In the full county panel, each additional facility prevents 1.56 deaths per 100,000 residents annually. A cause-of-death decomposition attributes the effect to mental health related deaths and to chronic-disease deaths, with placebo causes unchanged, direct evidence that treatment spills over onto physical health. Medicaid expansion amplifies facility effects, indicating that insurance coverage and treatment infrastructure are complements: facilities in high-uninsurance expansion counties prevent 1.80 all-cause and 0.16 MBD deaths per 100,000. Facilities operate partly by connecting patients to disability benefits and prescription treatment. Conservative estimates imply $11.7 million in annual net benefits per facility.-->
 
 </div>
 </details>
@@ -60,16 +64,17 @@ iii. 🏆 2026 IRP Dissertation Award, Institute for Research on Poverty, Univer
    *Status: **Revise and Resubmit**, Journal of Policy Analysis and Management*  
    [OSF Preprint](https://osf.io/preprints/osf/y6wzt)
 3. **Can Higher Education Stimulate Local Economic Development? The Labor Market Impacts of Federal University Expansion in Nigeria** (with [Godwin Aipoh](https://www.godwinaipoh.com/home))  
-   *Status: **Revise and Resubmit**, Journal of African Economies*  
+   *Status: **Revise and Resubmit (second round)**, Journal of African Economies*  
    [Annenberg EdWorkingPaper](https://edworkingpapers.com/sites/default/files/ai25-1321.pdf) | [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5575331)
 4. **The Effect of Online Sports Gambling Laws on Time Use** (with [Owen Fleming](https://www.omfleming.com/) and Tejendra Singh)  
    *Status: Working paper*  
    [OSF Preprint](https://osf.io/preprints/osf/nxg6y_v1)
-   
    *Media: [Investopedia](https://www.investopedia.com/how-sports-betting-is-taking-over-young-mens-time-and-finances-8788230), [Bipolar \& Bipartisan](https://bipolarandbipartisan.substack.com/p/gambling-on-little-league-some-americans)*  
 5. **Health Effects of Ambulance Deserts** (with Tejendra Singh)  
    *Status: Working paper*  
    [OSF Preprint](https://osf.io/preprints/osf/w23ap_v1)
+6. **Behavioral Health Treatment Capacity and Local Labor Markets**  
+   *Status: Submitted*
 
 ## <strong>Work in Progress</strong>
 
